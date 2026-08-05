@@ -42,7 +42,7 @@ export const creaProducto = async (req, res) => {
             Nombre,
             Descripcion,
             Precio,
-            Image,
+            Imagen,
             categoria,
             stock
         } = req.body;
@@ -53,7 +53,7 @@ export const creaProducto = async (req, res) => {
             !Nombre ||
             !Descripcion ||
             !Precio ||
-            !Image ||
+            !Imagen ||
             !categoria ||
             stock === undefined
         ) {
@@ -77,7 +77,7 @@ export const creaProducto = async (req, res) => {
             Nombre,
             Descripcion,
             Precio,
-            Image,
+            Imagen,
             categoria,
             stock
         });

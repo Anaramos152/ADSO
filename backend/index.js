@@ -34,13 +34,13 @@ app.get('/saludo', (req, res) => {
     });
 }); 
 // rutas de usuarios
-app.use('/', userRoutes);
+app.use('/api', userRoutes);
 // rutas de login
-app.use('/', loginRoutes);
+app.use('/api', loginRoutes);
 // rutas de recuperar contraseña
-app.use('/', recuperarRoutes);
+app.use('/api', recuperarRoutes);
 
-app.use('/', productoRoutes);
+app.use('/api', productoRoutes);
 
 
 
